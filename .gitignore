@@ -1,1 +1,10 @@
 *.class
+/out/
+/bin/
+/.idea/
+/.vscode/
+/.settings/
+/.classpath
+/.project
+.DS_Store
+Thumbs.db
